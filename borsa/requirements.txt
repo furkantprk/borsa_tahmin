@@ -1,0 +1,10 @@
+# --- Colab'ta Eksik Olanlar (Mutlaka Kurulmalı) ---
+yfinance
+pandas_ta
+supabase
+# python-dotenv  # Eğer ilerde .env kullanırsan gerekebilir, şimdilik config.py hardcoded.
+
+# --- Sentiment Analizi İçin (BERTurk) ---
+transformers
+torch
+gnews
